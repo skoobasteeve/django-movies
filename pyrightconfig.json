@@ -1,0 +1,6 @@
+{
+  "include": ["apps", "django_movies"],
+  "extraPaths": ["."],
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "basic",
+}
